@@ -1,0 +1,149 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum MatchStatus {
+  OPEN
+  READY_CHECK
+  MAP_VETO
+  SIDE_SELECT
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum TeamSide {
+  A
+  B
+}
+
+enum ValorantRole {
+  DUELIST
+  INITIATOR
+  CONTROLLER
+  SENTINEL
+  FLEX
+}
+
+enum StartingSide {
+  ATTACK
+  DEFENSE
+}
+
+model GuildConfig {
+  guildId          String   @id
+  voiceCategoryId  String?
+  autoVoiceEnabled Boolean  @default(false)
+  modRoleId        String?
+  currentSeason    Int      @default(1)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Player {
+  id            String        @id @default(cuid())
+  discordId     String
+  guildId       String
+  riotName      String?
+  riotTag       String?
+  region        String?
+  primaryRole   ValorantRole  @default(FLEX)
+  secondaryRole ValorantRole?
+  elo           Int           @default(1000)
+  wins          Int           @default(0)
+  losses        Int           @default(0)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  participations  MatchParticipant[]
+  seasonStandings SeasonStanding[]
+
+  @@unique([discordId, guildId])
+  @@index([guildId, elo(sort: Desc)])
+}
+
+model Match {
+  id                  String        @id @default(cuid())
+  guildId             String
+  channelId           String
+  messageId           String?
+  seasonNumber        Int           @default(1)
+  status              MatchStatus   @default(OPEN)
+  selectedMap         String?
+  bannedMaps          String[]      @default([])
+  vetoTurn            TeamSide?
+  sidePickerTeam      TeamSide?
+  teamAStartingSide   StartingSide?
+  winnerTeam          TeamSide?
+  roundScoreA         Int?
+  roundScoreB         Int?
+  customMatchId       String?
+  mvpRiotId           String?
+  mvpAgent            String?
+  mvpAcs              Int?
+  teamAVoiceChannelId String?
+  teamBVoiceChannelId String?
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+  completedAt         DateTime?
+
+  participants MatchParticipant[]
+
+  @@index([guildId, status])
+  @@index([guildId, createdAt(sort: Desc)])
+}
+
+model MatchParticipant {
+  id             String    @id @default(cuid())
+  matchId        String
+  playerId       String
+  team           TeamSide?
+  isCaptain      Boolean   @default(false)
+  isReady        Boolean   @default(false)
+  reportedWinner TeamSide?
+  eloBefore      Int?
+  eloDelta       Int?
+  joinedAt       DateTime  @default(now())
+
+  match  Match  @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  @@unique([matchId, playerId])
+  @@index([matchId])
+  @@index([playerId])
+}
+
+model Season {
+  id           String   @id @default(cuid())
+  guildId      String
+  seasonNumber Int
+  name         String
+  archivedAt   DateTime @default(now())
+
+  standings SeasonStanding[]
+
+  @@unique([guildId, seasonNumber])
+  @@index([guildId, seasonNumber(sort: Desc)])
+}
+
+model SeasonStanding {
+  id        String @id @default(cuid())
+  seasonId  String
+  playerId  String
+  discordId String
+  finalRank Int
+  finalElo  Int
+  wins      Int
+  losses    Int
+
+  season Season @relation(fields: [seasonId], references: [id], onDelete: Cascade)
+  player Player @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  @@unique([seasonId, playerId])
+  @@index([seasonId, finalRank])
+}

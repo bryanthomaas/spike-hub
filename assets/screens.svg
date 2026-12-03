@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 328" width="1200" height="328" role="img" aria-label="Discord embed previews showing a settled custom match with MVP and a player profile with per-map win rates">
+  <rect width="1200" height="328" rx="12" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="1199" height="327" rx="11.5" fill="none" stroke="#21262D" stroke-width="1" />
+
+  <!-- Panel 1: Match Complete + Custom Sync Embed (x=24, y=24, w=564, h=280) -->
+  <g transform="translate(24, 24)">
+    <rect width="564" height="280" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="280" rx="2" fill="#3FB950" />
+
+    <!-- Header -->
+    <text x="24" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Match Complete #A4F91C · Team A Wins</text>
+    <text x="540" y="34" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">Ascent · 13-11</text>
+
+    <!-- MVP Strip (stroke icon + factual stats) -->
+    <rect x="24" y="48" width="516" height="34" rx="6" fill="#0D1117" stroke="#21262D" />
+    <!-- Crisp 14px star/award vector icon -->
+    <path d="M 42 58 L 44.1 62.3 L 48.8 63 L 45.4 66.3 L 46.2 71 L 42 68.8 L 37.8 71 L 38.6 66.3 L 35.2 63 L 39.9 62.3 Z" fill="none" stroke="#FF4655" stroke-width="1.4" stroke-linejoin="round" />
+    <text x="58" y="69" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">MVP: Alex#NA1 (Jett · 298 ACS · 28/14/5)</text>
+    <text x="526" y="69" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">HS: 46%</text>
+
+    <!-- Team A Elo updates -->
+    <g transform="translate(24, 110)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="0" fill="#F0F6FC" font-weight="600">Team A (Win)</text>
+      <text x="0" y="24" fill="#E6EDF3">[C] @Alex</text>
+      <text x="234" y="24" text-anchor="end" fill="#3FB950">1666 (+16)</text>
+      <text x="0" y="46" fill="#C9D1D9">    @Sam</text>
+      <text x="234" y="46" text-anchor="end" fill="#3FB950">1316 (+16)</text>
+      <text x="0" y="68" fill="#C9D1D9">    @Kai</text>
+      <text x="234" y="68" text-anchor="end" fill="#3FB950">1216 (+16)</text>
+      <text x="0" y="90" fill="#C9D1D9">    @Riley</text>
+      <text x="234" y="90" text-anchor="end" fill="#3FB950">1166 (+16)</text>
+      <text x="0" y="112" fill="#C9D1D9">    @Devon</text>
+      <text x="234" y="112" text-anchor="end" fill="#3FB950">1116 (+16)</text>
+    </g>
+
+    <line x1="282" y1="98" x2="282" y2="232" stroke="#21262D" stroke-width="1" />
+
+    <!-- Team B Elo updates -->
+    <g transform="translate(304, 110)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="0" fill="#F0F6FC" font-weight="600">Team B</text>
+      <text x="0" y="24" fill="#E6EDF3">[C] @Jordan</text>
+      <text x="236" y="24" text-anchor="end" fill="#F85149">1484 (-16)</text>
+      <text x="0" y="46" fill="#C9D1D9">    @Taylor</text>
+      <text x="236" y="46" text-anchor="end" fill="#F85149">1334 (-16)</text>
+      <text x="0" y="68" fill="#C9D1D9">    @Morgan</text>
+      <text x="236" y="68" text-anchor="end" fill="#F85149">1234 (-16)</text>
+      <text x="0" y="90" fill="#C9D1D9">    @Casey</text>
+      <text x="236" y="90" text-anchor="end" fill="#F85149">1184 (-16)</text>
+      <text x="0" y="112" fill="#C9D1D9">    @Quinn</text>
+      <text x="236" y="112" text-anchor="end" fill="#F85149">1084 (-16)</text>
+    </g>
+
+    <text x="24" y="260" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Synced via /sync · Temporary Team A/B voice channels deleted</text>
+  </g>
+
+  <!-- Panel 2: /profile Embed with Map Win Rates (x=612, y=24, w=564, h=280) -->
+  <g transform="translate(612, 24)">
+    <rect width="564" height="280" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="280" rx="2" fill="#FF4655" />
+
+    <!-- Header -->
+    <text x="24" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Alex · In-House Profile</text>
+    <text x="540" y="34" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">Alex#NA1 (NA)</text>
+
+    <!-- 3 Key Metrics Row -->
+    <g transform="translate(24, 52)">
+      <rect x="0" y="0" width="164" height="54" rx="6" fill="#0D1117" stroke="#21262D" />
+      <text x="14" y="20" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Server Rank</text>
+      <text x="14" y="42" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700">#2</text>
+
+      <rect x="176" y="0" width="164" height="54" rx="6" fill="#0D1117" stroke="#21262D" />
+      <text x="190" y="20" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">In-House Elo</text>
+      <text x="190" y="42" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700">1666</text>
+
+      <rect x="352" y="0" width="164" height="54" rx="6" fill="#0D1117" stroke="#21262D" />
+      <text x="366" y="20" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Season Record</text>
+      <text x="366" y="42" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700">18W-9L (67%)</text>
+    </g>
+
+    <!-- Roles & Map Performance -->
+    <text x="24" y="132" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Preferred Roles: <tspan fill="#E6EDF3" font-weight="600">Duelist / Flex</tspan></text>
+    <line x1="24" y1="146" x2="540" y2="146" stroke="#21262D" stroke-width="1" />
+
+    <text x="24" y="168" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Map Win Rates</text>
+
+    <!-- Map Bar 1: Ascent 78% -->
+    <g transform="translate(24, 182)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="12" fill="#E6EDF3">Ascent</text>
+      <rect x="76" y="3" width="332" height="10" rx="5" fill="#21262D" />
+      <rect x="76" y="3" width="259" height="10" rx="5" fill="#3FB950" />
+      <text x="516" y="12" text-anchor="end" fill="#C9D1D9">78% (7-2)</text>
+    </g>
+
+    <!-- Map Bar 2: Haven 64% -->
+    <g transform="translate(24, 208)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="12" fill="#E6EDF3">Haven</text>
+      <rect x="76" y="3" width="332" height="10" rx="5" fill="#21262D" />
+      <rect x="76" y="3" width="212" height="10" rx="5" fill="#8B949E" />
+      <text x="516" y="12" text-anchor="end" fill="#C9D1D9">64% (7-4)</text>
+    </g>
+
+    <!-- Map Bar 3: Bind 33% -->
+    <g transform="translate(24, 234)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="12" fill="#E6EDF3">Bind</text>
+      <rect x="76" y="3" width="332" height="10" rx="5" fill="#21262D" />
+      <rect x="76" y="3" width="110" height="10" rx="5" fill="#F85149" />
+      <text x="516" y="12" text-anchor="end" fill="#C9D1D9">33% (2-4)</text>
+    </g>
+
+    <text x="24" y="264" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Season 2 active · Past standings archived via /season history</text>
+  </g>
+</svg>

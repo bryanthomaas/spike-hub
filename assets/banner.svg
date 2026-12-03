@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-label="Spike Hub: Discord bot for 10-man Valorant lobbies, role-aware 5v5 balancing, map vetoes, and live stats">
+  <!-- Grounded GitHub-dark surface -->
+  <rect width="1200" height="336" rx="12" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="1199" height="335" rx="11.5" fill="none" stroke="#21262D" stroke-width="1" />
+
+  <!-- Subtle architectural corner registration ticks (quiet chrome) -->
+  <g stroke="#30363D" stroke-width="1">
+    <path d="M 20 32 L 20 20 L 32 20" fill="none" />
+    <path d="M 1180 32 L 1180 20 L 1168 20" fill="none" />
+    <path d="M 20 304 L 20 316 L 32 316" fill="none" />
+    <path d="M 1180 304 L 1180 316 L 1168 316" fill="none" />
+  </g>
+
+  <!-- Left column: bespoke geometric mark + crisp typography on 8px grid -->
+  <g transform="translate(56, 68)">
+    <!-- Geometric Spike emblem (stroke-consistent SVG icon) -->
+    <g transform="translate(0, 0)">
+      <rect width="36" height="36" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <polygon points="18,7 27,18 18,29 9,18" fill="none" stroke="#F0F6FC" stroke-width="1.75" stroke-linejoin="round" />
+      <polygon points="18,13 22,18 18,23 14,18" fill="#FF4655" />
+    </g>
+
+    <text x="50" y="25" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500">Valorant In-House &amp; Stats Bot</text>
+
+    <text x="0" y="96" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.4">Spike Hub</text>
+
+    <text x="0" y="136" fill="#9DA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400">Balanced 10-man custom lobbies, role-aware 5v5 splits,</text>
+    <text x="0" y="162" fill="#9DA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400">captain map vetoes, side picks, and live Riot stats.</text>
+
+    <!-- Quiet monochrome metric line -->
+    <g transform="translate(0, 192)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+      <rect x="0" y="0" width="128" height="26" rx="6" fill="#161B22" stroke="#21262D" />
+      <text x="64" y="17" text-anchor="middle" fill="#C9D1D9">126-split solver</text>
+
+      <rect x="136" y="0" width="136" height="26" rx="6" fill="#161B22" stroke="#21262D" />
+      <text x="204" y="17" text-anchor="middle" fill="#C9D1D9">5 roles incl. Flex</text>
+
+      <rect x="280" y="0" width="132" height="26" rx="6" fill="#161B22" stroke="#21262D" />
+      <text x="346" y="17" text-anchor="middle" fill="#C9D1D9">Atomic Prisma tx</text>
+    </g>
+  </g>
+
+  <!-- Right column: focal Discord Map Veto embed preview -->
+  <g transform="translate(640, 36)">
+    <rect width="504" height="264" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <rect x="0" y="0" width="4" height="264" rx="2" fill="#FF4655" />
+
+    <!-- Header -->
+    <text x="24" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Map Veto #A4F91C</text>
+    <rect x="376" y="16" width="104" height="24" rx="5" fill="#21262D" stroke="#30363D" />
+    <text x="428" y="32" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">Elo Diff: 0</text>
+    <text x="24" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Team A Captain to ban · 30s turn timer</text>
+
+    <line x1="24" y1="68" x2="480" y2="68" stroke="#21262D" stroke-width="1" />
+
+    <!-- Team A -->
+    <g transform="translate(24, 90)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="0" fill="#F0F6FC" font-weight="600">Team A · 1280</text>
+      <text x="0" y="21" fill="#F0F6FC">[C] @Alex</text>
+      <text x="200" y="21" text-anchor="end" fill="#8B949E">1650 · Duel</text>
+      <text x="0" y="39" fill="#C9D1D9">    @Sam</text>
+      <text x="200" y="39" text-anchor="end" fill="#8B949E">1300 · Init</text>
+      <text x="0" y="57" fill="#C9D1D9">    @Kai</text>
+      <text x="200" y="57" text-anchor="end" fill="#8B949E">1200 · Ctrl</text>
+      <text x="0" y="75" fill="#C9D1D9">    @Riley</text>
+      <text x="200" y="75" text-anchor="end" fill="#8B949E">1150 · Sent</text>
+      <text x="0" y="93" fill="#C9D1D9">    @Devon</text>
+      <text x="200" y="93" text-anchor="end" fill="#8B949E">1100 · Flex</text>
+    </g>
+
+    <line x1="252" y1="80" x2="252" y2="190" stroke="#21262D" stroke-width="1" />
+
+    <!-- Team B -->
+    <g transform="translate(272, 90)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="0" y="0" fill="#F0F6FC" font-weight="600">Team B · 1280</text>
+      <text x="0" y="21" fill="#F0F6FC">[C] @Jordan</text>
+      <text x="208" y="21" text-anchor="end" fill="#8B949E">1500 · Duel</text>
+      <text x="0" y="39" fill="#C9D1D9">    @Taylor</text>
+      <text x="208" y="39" text-anchor="end" fill="#8B949E">1350 · Init</text>
+      <text x="0" y="57" fill="#C9D1D9">    @Morgan</text>
+      <text x="208" y="57" text-anchor="end" fill="#8B949E">1250 · Ctrl</text>
+      <text x="0" y="75" fill="#C9D1D9">    @Casey</text>
+      <text x="208" y="75" text-anchor="end" fill="#8B949E">1200 · Sent</text>
+      <text x="0" y="93" fill="#C9D1D9">    @Quinn</text>
+      <text x="208" y="93" text-anchor="end" fill="#8B949E">1100 · Flex</text>
+    </g>
+
+    <!-- Interactive Map Ban Buttons -->
+    <g transform="translate(24, 208)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="108" height="32" rx="6" fill="#DA3633" />
+      <text x="54" y="20" text-anchor="middle" fill="#FFFFFF">Ban Ascent</text>
+
+      <rect x="116" y="0" width="108" height="32" rx="6" fill="#DA3633" />
+      <text x="170" y="20" text-anchor="middle" fill="#FFFFFF">Ban Haven</text>
+
+      <rect x="232" y="0" width="108" height="32" rx="6" fill="#DA3633" />
+      <text x="286" y="20" text-anchor="middle" fill="#FFFFFF">Ban Lotus</text>
+
+      <rect x="348" y="0" width="108" height="32" rx="6" fill="#DA3633" />
+      <text x="402" y="20" text-anchor="middle" fill="#FFFFFF">Ban Split</text>
+    </g>
+  </g>
+</svg>
